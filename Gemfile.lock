@@ -15,13 +15,13 @@ GEM
       ruby2_keywords (~> 0.0.1)
     newrelic_rpm (10.2.0)
       logger
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     parallel (1.28.0)
     parser (3.3.12.0)
       ast (~> 2.4.1)
       racc
     prism (1.9.0)
-    puma (7.2.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.6)
